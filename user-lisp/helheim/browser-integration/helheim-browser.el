@@ -20,7 +20,7 @@
                ("us-east-2.console.aws.amazon.com" . yaml-ts-mode)
                ("ramdajs.com" . js-ts-mode)
                ("gitlab.com" . gfm-mode)
-               ("leetcode.com" . typescript-ts-mode)
+               ("leetcode.com" . c++-ts-mode)
                ("typescriptlang.org" . typescript-ts-mode)
                ("jsfiddle.net" . js-ts-mode)
                ("w3schools.com" . js-ts-mode)))
