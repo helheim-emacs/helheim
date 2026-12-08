@@ -35,7 +35,7 @@ With \\[universal-argument] justify paragraph."
 (defun +flex-fill-paragraph--next-fill-column ()
   "Return next `fill-column' value."
   (let* ((point (point))
-         (region (hel-region))
+         (region (hel-selection))
          (source-buffer (current-buffer))
          (mode major-mode)
          (fill-column (or +flex-fill-paragraph-column fill-column))
@@ -47,7 +47,7 @@ With \\[universal-argument] justify paragraph."
       (setq-local fill-column old-fill-column)
       (insert-buffer-substring source-buffer)
       (if region
-          (apply #'hel-set-region region)
+          (apply #'hel-select region)
         (goto-char point))
       (catch 'break
         (while (and (fill-paragraph nil region)
