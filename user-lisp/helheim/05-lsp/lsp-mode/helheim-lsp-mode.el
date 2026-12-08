@@ -6,6 +6,7 @@
            lsp-log-io nil
            lsp-enable-indentation t
            lsp-enable-imenu t
+           lsp-enable-on-type-formatting nil
            lsp-file-watch-threshold 1000)
   (:after-load
     (lsp-enable-which-key-integration)
