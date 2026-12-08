@@ -4,7 +4,7 @@
 (setup markdown-mode
   (:install t)
   (:mode ("README\\.md\\'" . gfm-mode)) ; Github Flavored Markdown
-  (:hook markdown-mode-hook +wrap-line-mode)
+  ;; (:hook markdown-mode-hook +wrap-line-mode)
   (:setopt markdown-list-indent-width 2
            markdown-enable-highlighting-syntax t
            markdown-fontify-code-blocks-natively t
@@ -103,7 +103,7 @@ See https://github.com/jrblevin/markdown-mode/issues/328."
     :source-dir "tree-sitter-markdown-inline/src")
   ;;
   (:command markdown-ts-mode)
-  (:hook markdown-ts-mode-hook +wrap-line-mode)
+  ;; (:hook markdown-ts-mode-hook +wrap-line-mode)
   (:hook markdown-ts-mode-hook
          (defun helheim-markdown-ts-mode-h ()
            (setq-local tab-width 2
