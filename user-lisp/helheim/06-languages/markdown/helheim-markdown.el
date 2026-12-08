@@ -37,12 +37,14 @@
                        fill-nobreak-predicate (cons #'markdown-code-block-at-point-p
                                                     fill-nobreak-predicate))
            (setf (alist-get ?` hel-surround-alist)
-                 '(:insert (lambda ()
-                             ;; If selection is linewise enclose in tripple
-                             ;; backticks, otherwise -- in sinlge one.
-                             (if (hel-linewise-selection-p)
-                                 '("```\n" . "\n```")
-                               '("`" . "`"))))))))
+                 `( :source ,(hel-surround-symmetric-source ?`)
+                    :delimiters (lambda ()
+                                  ;; If selection is linewise enclose in tripple
+                                  ;; backticks, otherwise -- in sinlge one.
+                                  (if (hel-line-selection-p)
+                                      '("```" . "```")
+                                    '("`" . "`")))
+                    :padding linewise)))))
 
 (define-advice markdown-match-generic-metadata (:override (&rest  _)
                                                 disable-metadata-fontification)
@@ -109,12 +111,14 @@ See https://github.com/jrblevin/markdown-mode/issues/328."
            (setq-local tab-width 2
                        visual-fill-column-width (+ fill-column 10))
            (setf (alist-get ?` hel-surround-alist)
-                 '(:insert (lambda ()
-                             ;; If selection is linewise enclose in tripple
-                             ;; backticks, otherwise -- in sinlge one.
-                             (if (hel-linewise-selection-p)
-                                 '("```\n" . "\n```")
-                               '("`" . "`"))))))))
+                 `( :source ,(hel-surround-symmetric-source ?`)
+                    :delimiters (lambda ()
+                                  ;; If selection is linewise enclose in tripple
+                                  ;; backticks, otherwise -- in sinlge one.
+                                  (if (hel-line-selection-p)
+                                      '("```" . "```")
+                                    '("`" . "`")))
+                    :padding linewise)))))
 
 ;;;; keybindings
 
