@@ -15,8 +15,8 @@
   (let ((deactivate-mark nil))
     (apply orig-fun args)
     (hel-normal-state)
-    (hel-set-region whisper--marker (point)
-                    (if (eq whisper-return-cursor 'start) -1))))
+    (hel-select (hel-range whisper--marker (point))
+                (if (eq whisper-return-cursor 'start) -1 1))))
 
 ;;; .
 (provide 'helheim-whisper)
