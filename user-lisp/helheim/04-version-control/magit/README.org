@@ -31,73 +31,73 @@ hidden commands.
 
 **** Full keymap
 
-| Hel      | Magit   | Command                                            |
-|----------+---------+----------------------------------------------------|
-| =j=        | =<down>=  | next line                                          |
-| =k=        | =<up>=    | previous line                                      |
-| =C-j=      | =n=       | ~magit-section-forward~                              |
-| =C-k=      | =p=       | ~magit-section-backward~                             |
-| =a=        | =a=       | ~magit-apply~                                        |
-| =A=        | =A=       | ~magit-cherry-pick~                                  |
-| =b=        | =b=       | ~magit-branch~                                       |
-| =B=        | =B=       | ~magit-bisect~                                       |
-| =c=        | =c=       | ~magit-commit~                                       |
-| =C=        | =C=       | ~magit-commit-add-log~                               |
+| Hel      | Magit   | Command                                           |
+|----------+---------+---------------------------------------------------|
+| =j=        | =<down>=  | next line                                         |
+| =k=        | =<up>=    | previous line                                     |
+| =C-j=      | =n=       | ~magit-section-forward~                             |
+| =C-k=      | =p=       | ~magit-section-backward~                            |
+| =a=        | =a=       | ~magit-apply~                                       |
+| =A=        | =A=       | ~magit-cherry-pick~                                 |
+| =b=        | =b=       | ~magit-branch~                                      |
+| =B=        | =B=       | ~magit-bisect~                                      |
+| =c=        | =c=       | ~magit-commit~                                      |
+| =C=        | =C=       | ~magit-commit-add-log~                              |
 | =d=        | =k=       | ~magit-delete-thing~ — discard hunk / delete brunch |
-| =D=        | =K=       | ~magit-file-untrack~                                 |
-| =,d=       | =d=       | ~magit-diff~                                         |
-| =,D=       | =D=       | ~magit-diff-refresh~                                 |
-| =e=        | =e=       | ~magit-ediff-dwim~                                   |
-| =E=        | =E=       | ~magit-ediff~                                        |
-| =f=        | =f=       | ~magit-fetch~                                        |
-| =F=        | =F=       | ~magit-pull~                                         |
-| =h= or =?=   | =h= or =?=  | ~magit-dispatch~                                     |
-| =,i=       | =i=       | ~magit-gitignore~                                    |
-| =I=        | =I=       | ~magit-init~                                         |
-| =l=        | =l=       | ~magit-log~                                          |
-| =L=        | =L=       | ~magit-log-refresh~                                  |
-| =m=        | =m=       | ~magit-merge~                                        |
-| =M=        | =M=       | ~magit-remote~                                       |
-| =n=        | =y=       | ~magit-show-refs~                                    |
-| =N=        | =Y=       | ~magit-cherry~                                       |
-| =o=        | =o=       | ~magit-submodule~                                    |
-| =O=        | =O=       | ~magit-subtree~                                      |
-| =p=        | =P=       | ~magit-push~                                         |
-| =q=        | =q=       | ~magit-mode-bury-buffer~                             |
-| =Q= or =;=   | =Q= or =:=  | ~magit-git-command~                                  |
-| =r=        | =r=       | ~magit-rebase~                                       |
-| =R=        | =R=       | ~magit-file-rename~                                  |
-| =s=        | =s=       | ~magit-stage~                                        |
-| =S=        | =S=       | ~magit-stage-modified~                               |
-| =t=        | =t=       | ~magit-tag~                                          |
-| =T=        | =T=       | ~magit-notes~                                        |
-| =u=        | =u=       | ~magit-unstage~                                      |
-| =U=        | =U=       | ~magit-unstage-all~                                  |
-| =v=        | =C-SPC=   | toggle selection                                   |
-| =,v=       | =v=       | ~magit-reverse~                                      |
-| =,V=       | =V=       | ~magit-revert~                                       |
-| =w=        | =w=       | ~magit-am~                                           |
-| =W=        | =W=       | ~magit-patch~                                        |
-| =x=        | =x=       | ~magit-reset-quickly~                                |
-| =X=        | =X=       | ~magit-reset~                                        |
-| =y=        | =C-w=     | ~magit-copy-section-value~                           |
-| =Y=        | =M-w=     | ~magit-copy-buffer-revision~                         |
-| =Z=        | =z=       | ~magit-stash~                                        |
-| =,z= or =%=  | =Z= or =%=  | ~magit-worktree~                                     |
-|          | =j=       | ~magit-status-quick~                                 |
-| =$=        | =$=       | ~magit-process-buffer~                               |
-| =!=        | =!=       | ~magit-run~                                          |
-| =>=        | =>=       | ~magit-sparse-checkout~                              |
-| =C-w r=    | =g=       | ~magit-refresh~                                      |
-| =g r=      | =G=       | ~magit-refresh-all~                                  |
-| =SPC SPC=  | =C-c C-c= | ~magit-dispatch~                                     |
-| =,,=       | =J=       | ~magit-display-repository-buffer~                    |
-| =,?= or =H=  | =H=       | ~magit-describe-section~                             |
-| =,e=       | =C-c C-e= | ~magit-edit-thing~                                   |
-| =,o=       | =C-c C-o= | ~magit-browse-thing~                                 |
-| =,n=       | =C-c C-r= | ~magit-next-reference~                               |
-| =,p= or =,N= |         | ~magit-previous-reference~                           |
-| =,y=       | =C-c C-w= | ~magit-copy-thing~                                   |
+| =D=        | =K=       | ~magit-file-untrack~                                |
+| =,d=       | =d=       | ~magit-diff~                                        |
+| =,D=       | =D=       | ~magit-diff-refresh~                                |
+| =e=        | =e=       | ~magit-ediff-dwim~                                  |
+| =E=        | =E=       | ~magit-ediff~                                       |
+| =f=        | =f=       | ~magit-fetch~                                       |
+| =F=        | =F=       | ~magit-pull~                                        |
+| =h= or =?=   | =h= or =?=  | ~magit-dispatch~                                    |
+| =,i=       | =i=       | ~magit-gitignore~                                   |
+| =I=        | =I=       | ~magit-init~                                        |
+| =l=        | =l=       | ~magit-log~                                         |
+| =L=        | =L=       | ~magit-log-refresh~                                 |
+| =m=        | =m=       | ~magit-merge~                                       |
+| =M=        | =M=       | ~magit-remote~                                      |
+| =n=        | =y=       | ~magit-show-refs~                                   |
+| =N=        | =Y=       | ~magit-cherry~                                      |
+| =o=        | =o=       | ~magit-submodule~                                   |
+| =O=        | =O=       | ~magit-subtree~                                     |
+| =p=        | =P=       | ~magit-push~                                        |
+| =q=        | =q=       | ~magit-mode-bury-buffer~                            |
+| =Q= or =;=   | =Q= or =:=  | ~magit-git-command~                                 |
+| =r=        | =r=       | ~magit-rebase~                                      |
+| =R=        | =R=       | ~magit-file-rename~                                 |
+| =s=        | =s=       | ~magit-stage~                                       |
+| =S=        | =S=       | ~magit-stage-modified~                              |
+| =t=        | =t=       | ~magit-tag~                                         |
+| =T=        | =T=       | ~magit-notes~                                       |
+| =u=        | =u=       | ~magit-unstage~                                     |
+| =U=        | =U=       | ~magit-unstage-all~                                 |
+| =v=        | =C-SPC=   | toggle selection                                  |
+| =,v=       | =v=       | ~magit-reverse~                                     |
+| =,V=       | =V=       | ~magit-revert~                                      |
+| =w=        | =w=       | ~magit-am~                                          |
+| =W=        | =W=       | ~magit-patch~                                       |
+| =x=        | =x=       | ~magit-reset-quickly~                               |
+| =X=        | =X=       | ~magit-reset~                                       |
+| =y=        | =C-w=     | ~magit-copy-section-value~                          |
+| =Y=        | =M-w=     | ~magit-copy-buffer-revision~                        |
+| =Z=        | =z=       | ~magit-stash~                                       |
+| =,z= or =%=  | =Z= or =%=  | ~magit-worktree~                                    |
+|          | =j=       | ~magit-status-quick~                                |
+| =$=        | =$=       | ~magit-process-buffer~                              |
+| =!=        | =!=       | ~magit-run~                                         |
+| =>=        | =>=       | ~magit-sparse-checkout~                             |
+| =C-w r=    | =g=       | ~magit-refresh~                                     |
+| =g r=      | =G=       | ~magit-refresh-all~                                 |
+| =SPC SPC=  | =C-c C-c= | ~magit-dispatch~                                    |
+| =,,=       | =J=       | ~magit-display-repository-buffer~                   |
+| =,?= or =H=  | =H=       | ~magit-describe-section~                            |
+| =,e=       | =C-c C-e= | ~magit-edit-thing~                                  |
+| =,o=       | =C-c C-o= | ~magit-browse-thing~                                |
+| =,n=       | =C-c C-r= | ~magit-next-reference~                              |
+| =,p= or =,N= |         | ~magit-previous-reference~                          |
+| =,y=       | =C-c C-w= | ~magit-copy-thing~                                  |
 
 *** Status buffer (~magit-status-mode-map~)
 
