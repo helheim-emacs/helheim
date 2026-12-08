@@ -3,9 +3,9 @@
 (setup c-ts-mode
   (add-to-list 'major-mode-remap-defaults '(c-mode . c-ts-mode))
   (add-to-list 'major-mode-remap-defaults '(c++-mode . c++-ts-mode))
-  (:hook ( c-mode-hook c++-mode-hook
-           c-ts-mode-hook c++-ts-mode-hook)
-         helheim-lsp)
+  (:hook ( c-mode-hook c++-mode-hook c-ts-mode-hook c++-ts-mode-hook)
+         ( helheim-lsp
+           electric-pair-local-mode))
   (:hook (c-ts-mode-hook c++-ts-mode-hook)
          helheim-c-ts-use-google-indent-style)
   (:setopt c-ts-indent-offset 4
