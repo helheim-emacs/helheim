@@ -80,10 +80,10 @@ See https://github.com/jrblevin/markdown-mode/issues/328."
         "z ,"      'markdown-insert-gfm-code-block)
       (:bind
         ;; toggle
-        "C-c t i"  '("show/hide images" . markdown-toggle-inline-images)
-        "C-c t l"  '("show/hide links" . markdown-toggle-url-hiding)
-        "C-c t m"  '("show/hide markup" . markdown-toggle-markup-hiding)
-        "C-c t M"  '("show/hide LaTeX math" . markdown-toggle-math)))))
+        "C-c t i"   '("show/hide images" . markdown-toggle-inline-images)
+        "C-c t l"   '("show/hide links" . markdown-toggle-url-hiding)
+        "C-c t RET" '("show/hide markup" . markdown-toggle-markup-hiding)
+        "C-c t M"   '("show/hide LaTeX math" . markdown-toggle-math)))))
 
 ;;; markdown-ts-mode
 
@@ -128,17 +128,17 @@ See https://github.com/jrblevin/markdown-mode/issues/328."
         "z C-j"     'outline-forward-same-level
         "z C-k"     'outline-backward-same-level
         ;;
-        "] c"       'markdown-ts-move-to-next-code-block
-        "[ c"       'markdown-ts-move-to-previous-code-block
-        ", ,"       'markdown-ts-insert-structure
-        ", r"       'markdown-ts-renumber-list
-        ", f"       'markdown-ts-emphasize
-        ", t"       'markdown-ts-table-insert-table)
+        "] c"       '("next code block" . markdown-ts-move-to-next-code-block)
+        "[ c"       '("prev code block" . markdown-ts-move-to-previous-code-block)
+        ", ,"       '("insert structure" . markdown-ts-insert-structure)
+        ", r"       '("renumber list" . markdown-ts-renumber-list)
+        ", f"       '("emphasize" . markdown-ts-emphasize)
+        ", t"       '("insert table" . markdown-ts-table-insert-table))
       (:bind
-        "C-c C-c"   'markdown-ts-toggle-checkbox
-        "C-c t i"   'markdown-ts-toggle-inline-images
-        "C-c t m"   'markdown-ts-toggle-hide-markup
-        "C-c t RET" 'markdown-ts-toggle-hide-markup
+        "C-c C-c"   '("toggle checkbox" . markdown-ts-toggle-checkbox)
+        "C-c t i"   '("show/hide images" . markdown-ts-toggle-inline-images)
+        "C-c t m"   '("show/hide markup" . markdown-ts-toggle-hide-markup)
+        "C-c t RET" '("show/hide markup" . markdown-ts-toggle-hide-markup)
         "M-RET"     'markdown-ts-insert-list-item))
 
     (:keymap markdown-ts-view-mode-map
@@ -149,17 +149,17 @@ See https://github.com/jrblevin/markdown-mode/issues/328."
         "z C-j"     'outline-forward-same-level
         "z C-k"     'outline-backward-same-level
         ;;
-        "] c"       'markdown-ts-move-to-next-code-block
-        "[ c"       'markdown-ts-move-to-previous-code-block)
+        "] c"       '("next code block" . markdown-ts-move-to-next-code-block)
+        "[ c"       '("prev code block" . markdown-ts-move-to-previous-code-block))
       (:bind
-        "C-c t i"   'markdown-ts-toggle-inline-images
-        "C-c t m"   'markdown-ts-toggle-hide-markup
-        "C-c t RET" 'markdown-ts-toggle-hide-markup))
+        "C-c t i"   '("show/hide images" . markdown-ts-toggle-inline-images)
+        "C-c t m"   '("show/hide markup" . markdown-ts-toggle-hide-markup)
+        "C-c t RET" '("show/hide markup" . markdown-ts-toggle-hide-markup)))
 
     (:keymap markdown-ts-code-block-in-context-mode-map
       (:bind :state normal
-        "g d"       'markdown-ts--code-block-xref-find-definitions
-        "g q"       'markdown-ts--code-block-fill-paragraph))
+        "g d"       '("code-block xref find definitions" . markdown-ts--code-block-xref-find-definitions)
+        "g q"       '("code-block fill paragraph" . markdown-ts--code-block-fill-paragraph)))
 
     (:keymap markdown-ts-in-table-mode-map
       (:bind :state normal
